@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+
+# Never commit downloaded raw data or credentials
+/data/
+/downloads/
+*.pem
+*.key
+.aws/
