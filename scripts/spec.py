@@ -20,7 +20,7 @@ on S3: inventory and layout" doc) — this covers SIMULATED data only, under
               vibration.parquet   (VSL campaigns only)
 
 STILL UNKNOWN: the layout of real fault-seeded rig data and TestIQ site data
-(`sbai-data-lake-prod`). `source="real"` is deliberately NOT modeled below —
+(`sbai-datalake-prod`). `source="real"` is deliberately NOT modeled below —
 build that in once that inventory exists, rather than guessing.
 """
 

@@ -1,0 +1,44 @@
+[
+  {
+    "local_folder": "01_baseline_17nov_golden",
+    "pump_type": "triple_screw",
+    "fault_mode": "healthy",
+    "session_label": "2026-11-17_golden",
+    "note": "golden reference healthy baseline"
+  },
+  {
+    "local_folder": "02_baseline_30sep_healthy_other_day",
+    "pump_type": "triple_screw",
+    "fault_mode": "healthy",
+    "session_label": "2026-09-30_other_day",
+    "note": "healthy baseline, captured on a different day than the golden reference"
+  },
+  {
+    "local_folder": "03_fault_coupling_offset_17nov",
+    "pump_type": "triple_screw",
+    "fault_mode": "coupling_offset",
+    "session_label": "2026-11-17",
+    "note": "has severity_0.375mm/ and severity_0.55mm/ subfolders; preserved as-is"
+  },
+  {
+    "local_folder": "04_fault_cavitation_low_suction_05oct",
+    "pump_type": "triple_screw",
+    "fault_mode": "cavitation_low_suction",
+    "session_label": "2026-10-05",
+    "note": "single continuous run transitioning healthy -> fault -> recovered, not discrete operating-condition snapshots"
+  },
+  {
+    "local_folder": "05_fault_pipe_strain_03aug",
+    "pump_type": "triple_screw",
+    "fault_mode": "pipe_strain",
+    "session_label": "2026-08-03",
+    "note": "severity (5mm) encoded in filenames, not a subfolder"
+  },
+  {
+    "local_folder": "06_fault_soft_foot_03aug",
+    "pump_type": "triple_screw",
+    "fault_mode": "soft_foot",
+    "session_label": "2026-08-03",
+    "note": "severity (3mm) encoded in filenames, not a subfolder"
+  }
+]

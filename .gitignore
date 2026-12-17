@@ -12,3 +12,6 @@ venv/
 *.pem
 *.key
 .aws/
+*:Zone.Identifier
+scripts/data/
+fault-seeding-curated/

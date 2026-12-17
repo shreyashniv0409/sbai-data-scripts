@@ -35,7 +35,7 @@ GOLDEN_DATASET_BUCKET = BucketConfig(
 )
 
 DATA_LAKE_BUCKET = BucketConfig(
-    name=os.environ.get("SB_DATA_LAKE_BUCKET", "sbai-data-lake-prod"),
+    name=os.environ.get("SB_DATA_LAKE_BUCKET", "sbai-datalake-prod"),
     description="TestIQ real-world site data. Layout not yet confirmed.",
 )
 
